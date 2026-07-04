@@ -3,504 +3,31 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Chris's Affordable Lawn Care | Pensacola, FL | Free Estimates</title>
-<meta name="description" content="Chris's Affordable Lawn Care — shrub trimming, lawn maintenance, flower beds, tree trimming. Free estimates. Call Chris at 334-235-6485." />
-
+<title>Chris's Affordable Lawn Care | Pensacola FL & Mobile, Foley, Orange Beach AL | Free Estimates</title>
+<meta name="description" content="Chris's Affordable Lawn Care serves Pensacola FL and Mobile, Foley, Summerdale, Robertsdale & Orange Beach, AL — lawn maintenance, shrub trimming, flower beds, tree trimming. Free estimates. Call or text Chris at 334-235-6485." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 
-<style>
-  :root {
-    --bg: #0f1611;
-    --bg-alt: #16201a;
-    --surface: #1d2a22;
-    --ink: #f1f5ed;
-    --ink-dim: #a5b5a8;
-    --accent: #d4e84a;
-    --accent2: #4caf50;
-    --accent-ink: #0f1611;
-    --rule: #2a3a30;
-  }
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Chris's Affordable Lawn Care",
+  "telephone": "+13342356485",
+  "priceRange": "$$",
+  "areaServed": [
+    { "@type": "City", "name": "Pensacola, FL" },
+    { "@type": "City", "name": "Mobile, AL" },
+    { "@type": "City", "name": "Foley, AL" },
+    { "@type": "City", "name": "Summerdale, AL" },
+    { "@type": "City", "name": "Robertsdale, AL" },
+    { "@type": "City", "name": "Orange Beach, AL" }
+  ]
+}
+</script>
 
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: 'Nunito', sans-serif;
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-
-  h1,h2,h3 {
-    font-family: 'Oswald', sans-serif;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    line-height: 1.05;
-    margin: 0;
-  }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-
-  /* ── TOPBAR ── */
-  .topbar {
-    background: var(--accent);
-    color: var(--accent-ink);
-    text-align: center;
-    padding: 10px 24px;
-    font-family: 'Oswald', sans-serif;
-    font-size: 15px; font-weight: 600;
-    letter-spacing: 0.06em; text-transform: uppercase;
-  }
-  .topbar a { color: var(--accent-ink); font-weight: 700; }
-
-  /* ── NAV ── */
-  .nav {
-    background: rgba(15,22,17,0.97);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--rule);
-    padding: 16px 0;
-    position: sticky; top: 0; z-index: 50;
-  }
-  .nav-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .brand {
-    display: flex; align-items: center; gap: 10px;
-    font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 20px;
-    text-transform: uppercase; color: var(--ink); letter-spacing: 0.02em;
-  }
-  .brand-icon {
-    width: 32px; height: 32px; background: var(--accent); border-radius: 50%;
-    display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
-  }
-  .nav-links { display: flex; gap: 8px; align-items: center; }
-  .nav-book {
-    background: transparent; color: var(--accent); border: 1px solid var(--accent);
-    padding: 9px 18px; font-family: 'Oswald', sans-serif; font-weight: 600;
-    text-transform: uppercase; letter-spacing: 0.06em; font-size: 13px;
-    border-radius: 3px; transition: all .15s; cursor: pointer;
-  }
-  .nav-book:hover { background: var(--accent); color: var(--accent-ink); text-decoration: none; }
-  .nav-cta {
-    background: var(--accent); color: var(--accent-ink);
-    padding: 10px 22px; font-family: 'Oswald', sans-serif; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.06em; font-size: 14px;
-    border-radius: 3px; transition: transform .15s, box-shadow .15s; white-space: nowrap;
-  }
-  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(212,232,74,0.25); text-decoration: none; }
-
-  /* ── HERO ── */
-  .hero {
-    position: relative;
-    min-height: 88vh;
-    display: flex; align-items: center;
-    overflow: hidden;
-  }
-  .hero-bg {
-    position: absolute; inset: 0;
-    background-image: url('https://images.pexels.com/photos/4162011/pexels-photo-4162011.jpeg?auto=compress&cs=tinysrgb&w=1600');
-    background-size: cover; background-position: center 40%;
-    transform: scale(1.03);
-    transition: transform 8s ease;
-  }
-  .hero-bg::after {
-    content: '';
-    position: absolute; inset: 0;
-    background: linear-gradient(
-      100deg,
-      rgba(10,16,12,0.93) 0%,
-      rgba(10,16,12,0.80) 45%,
-      rgba(10,16,12,0.35) 100%
-    );
-  }
-  .hero-grid {
-    display: grid; grid-template-columns: 1.2fr 1fr;
-    gap: 60px; align-items: start;
-    position: relative; z-index: 1; width: 100%;
-    padding: 80px 0 100px;
-  }
-  .eyebrow {
-    display: inline-block; color: var(--accent);
-    font-family: 'Oswald', sans-serif; font-size: 13px;
-    letter-spacing: 0.18em; text-transform: uppercase;
-    margin-bottom: 20px; border-left: 3px solid var(--accent); padding-left: 12px;
-  }
-  .hero h1 { font-size: clamp(38px, 5.5vw, 72px); text-transform: uppercase; margin-bottom: 10px; }
-  .hero h1 .accent { color: var(--accent); }
-  .tagline-quote {
-    font-size: 20px; font-style: italic; color: var(--accent2);
-    margin: 0 0 20px; font-weight: 600;
-  }
-  .hero p.lede { font-size: 18px; color: rgba(241,245,237,0.85); max-width: 520px; margin: 0 0 36px; }
-  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 16px 28px; font-family: 'Oswald', sans-serif; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.05em; font-size: 15px;
-    border-radius: 3px; border: 0; cursor: pointer;
-    transition: transform .15s, box-shadow .15s; text-decoration: none;
-  }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(212,232,74,0.4); text-decoration: none; }
-  .btn-green { background: var(--accent2); color: #fff; }
-  .btn-green:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(76,175,80,0.4); text-decoration: none; }
-  .btn-secondary { background: transparent; color: var(--ink); border: 1px solid rgba(255,255,255,0.3); }
-  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-
-  /* Hero contact card */
-  .contact-card {
-    background: rgba(22,32,26,0.92);
-    backdrop-filter: blur(12px);
-    border: 1px solid var(--rule);
-    padding: 32px; border-radius: 8px; position: relative;
-  }
-  .contact-card::before {
-    content: ''; position: absolute;
-    top: -1px; left: -1px; right: -1px; height: 4px;
-    background: linear-gradient(90deg, var(--accent), var(--accent2));
-    border-radius: 8px 8px 0 0;
-  }
-  .card-label {
-    font-family: 'Oswald', sans-serif; font-size: 11px;
-    letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 6px;
-  }
-  .phone-big {
-    font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700;
-    color: var(--ink); display: block; margin-bottom: 4px;
-  }
-  .phone-big:hover { color: var(--accent); text-decoration: none; }
-  .phone-note { color: var(--ink-dim); font-size: 14px; margin-bottom: 0; }
-  .card-divider { border: 0; border-top: 1px solid var(--rule); margin: 20px 0; }
-  .form-title {
-    font-family: 'Oswald', sans-serif; font-size: 15px;
-    text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px; color: var(--ink);
-  }
-  .form-group { margin-bottom: 12px; }
-  .form-group label {
-    display: block; font-size: 11px; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-dim); margin-bottom: 5px;
-  }
-  .form-group input, .form-group select, .form-group textarea {
-    width: 100%; background: rgba(15,22,17,0.8); border: 1px solid var(--rule);
-    color: var(--ink); padding: 10px 13px;
-    font-family: 'Nunito', sans-serif; font-size: 15px;
-    border-radius: 3px; outline: none; transition: border-color .15s;
-  }
-  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
-  .form-group textarea { resize: vertical; min-height: 72px; }
-  .form-group select option { background: #1d2a22; }
-  .form-submit {
-    width: 100%; background: var(--accent); color: var(--accent-ink); border: none;
-    padding: 15px; font-family: 'Oswald', sans-serif; font-weight: 700;
-    text-transform: uppercase; font-size: 16px; letter-spacing: 0.08em;
-    border-radius: 3px; cursor: pointer; transition: transform .15s, box-shadow .15s; margin-top: 4px;
-  }
-  .form-submit:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(212,232,74,0.3); }
-  .form-note { font-size: 12px; color: var(--ink-dim); text-align: center; margin-top: 8px; }
-  .form-success { display: none; text-align: center; padding: 24px 0; }
-  .form-success .checkmark { font-size: 44px; margin-bottom: 10px; }
-  .form-success h3 { color: var(--accent); font-size: 20px; margin-bottom: 8px; }
-  .form-success p { color: var(--ink-dim); font-size: 14px; }
-
-  /* ── TRUST STRIP ── */
-  .trust { background: var(--accent); padding: 22px 0; }
-  .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
-  .trust-item .t-label {
-    font-family: 'Oswald', sans-serif; text-transform: uppercase;
-    font-size: 14px; font-weight: 700; color: var(--accent-ink); letter-spacing: 0.04em;
-  }
-  .trust-item .t-detail { font-size: 12px; color: rgba(15,22,17,0.65); margin-top: 2px; font-weight: 600; }
-  .trust-item .t-icon { font-size: 22px; margin-bottom: 4px; }
-
-  /* ── HUMOR ── */
-  .humor-section { padding: 90px 0; background: var(--bg); }
-  .section-head { margin-bottom: 48px; }
-  .section-head h2 { font-size: clamp(30px, 4.5vw, 50px); text-transform: uppercase; margin-bottom: 12px; }
-  .section-head h2 .accent { color: var(--accent); }
-  .section-head p { color: var(--ink-dim); font-size: 17px; margin: 0; }
-  .humor-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr);
-    gap: 2px; background: var(--rule);
-    border: 1px solid var(--rule); border-radius: 6px; overflow: hidden;
-  }
-  .humor-card {
-    background: var(--bg); padding: 36px 28px;
-    transition: background .2s; position: relative; overflow: hidden;
-  }
-  .humor-card:hover { background: var(--surface); }
-  .humor-card::after {
-    content: ''; position: absolute; bottom: 0; left: 0;
-    width: 0; height: 3px; background: var(--accent); transition: width .3s;
-  }
-  .humor-card:hover::after { width: 100%; }
-  .humor-emoji { font-size: 40px; margin-bottom: 16px; display: block; }
-  .humor-card h3 { font-size: 19px; text-transform: uppercase; margin-bottom: 10px; color: var(--accent); }
-  .humor-card p { color: var(--ink-dim); font-size: 15px; margin: 0; line-height: 1.6; }
-
-  /* ── SERVICES WITH PHOTOS ── */
-  .services-section { padding: 90px 0; background: var(--bg-alt); }
-  .services-grid {
-    display: grid; grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  .service-card {
-    border-radius: 6px; overflow: hidden;
-    background: var(--surface); border: 1px solid var(--rule);
-    transition: transform .2s, box-shadow .2s; position: relative;
-  }
-  .service-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.4); }
-  .service-photo {
-    width: 100%; height: 200px; object-fit: cover; display: block;
-    filter: brightness(0.85) saturate(1.1);
-    transition: filter .3s;
-  }
-  .service-card:hover .service-photo { filter: brightness(0.95) saturate(1.2); }
-  .service-body { padding: 24px 26px; }
-  .service-icon { font-size: 28px; margin-bottom: 10px; display: block; }
-  .service-card h3 { font-size: 22px; text-transform: uppercase; margin-bottom: 8px; color: var(--ink); }
-  .service-card p { color: var(--ink-dim); font-size: 15px; margin: 0; line-height: 1.6; }
-
-  /* ── GALLERY ── */
-  .gallery-section { padding: 90px 0; background: var(--bg); }
-  .gallery-intro { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; flex-wrap: wrap; gap: 16px; }
-  .gallery-note { font-size: 13px; color: var(--ink-dim); font-style: italic; max-width: 300px; text-align: right; }
-
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: auto auto;
-    gap: 8px;
-  }
-  .gallery-item {
-    overflow: hidden; border-radius: 4px; position: relative; cursor: pointer;
-    background: var(--surface);
-  }
-  .gallery-item img {
-    width: 100%; height: 240px; object-fit: cover; display: block;
-    filter: brightness(0.9) saturate(1.1);
-    transition: transform .4s ease, filter .3s;
-  }
-  .gallery-item:hover img { transform: scale(1.05); filter: brightness(1) saturate(1.2); }
-  .gallery-item .g-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(to top, rgba(10,16,12,0.75) 0%, transparent 60%);
-    opacity: 0; transition: opacity .3s;
-    display: flex; align-items: flex-end; padding: 16px;
-  }
-  .gallery-item:hover .g-overlay { opacity: 1; }
-  .gallery-item .g-label {
-    font-family: 'Oswald', sans-serif; font-size: 14px;
-    text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent);
-  }
-  /* Make first item span 2 columns */
-  .gallery-item.featured { grid-column: span 2; }
-  .gallery-item.featured img { height: 320px; }
-
-  /* Lightbox */
-  .lightbox {
-    display: none; position: fixed; inset: 0;
-    background: rgba(0,0,0,0.92); z-index: 200;
-    align-items: center; justify-content: center; padding: 24px;
-  }
-  .lightbox.open { display: flex; }
-  .lightbox img { max-width: 90vw; max-height: 85vh; object-fit: contain; border-radius: 4px; }
-  .lightbox-close {
-    position: absolute; top: 20px; right: 28px;
-    font-size: 36px; color: #fff; cursor: pointer; line-height: 1;
-    font-family: 'Oswald', sans-serif; opacity: 0.7;
-  }
-  .lightbox-close:hover { opacity: 1; }
-  .lightbox-caption {
-    position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
-    font-family: 'Oswald', sans-serif; font-size: 14px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--accent); text-align: center;
-  }
-
-  /* ── WHY CHRIS ── */
-  .whychris { padding: 90px 0; background: var(--bg-alt); }
-  .whychris-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-  .big-quote {
-    font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 400;
-    line-height: 1.3; color: var(--ink); position: relative; padding-top: 20px;
-  }
-  .big-quote::before {
-    content: '"'; position: absolute; top: -20px; left: -8px;
-    font-size: 80px; color: var(--accent); line-height: 1; font-weight: 700; opacity: 0.4;
-  }
-  .points-list { list-style: none; padding: 0; margin: 0; }
-  .points-list li {
-    padding: 18px 0; border-bottom: 1px solid var(--rule);
-    display: flex; gap: 16px; align-items: flex-start;
-    font-size: 16px; color: var(--ink-dim);
-  }
-  .points-list li:last-child { border-bottom: 0; }
-  .points-list li .pt-marker {
-    flex-shrink: 0; width: 22px; height: 22px; background: var(--accent);
-    border-radius: 50%; display: flex; align-items: center; justify-content: center;
-    font-size: 12px; font-weight: 700; color: var(--accent-ink); margin-top: 2px;
-  }
-
-  /* ── BOOK ONLINE ── */
-  .booking-section { padding: 90px 0; background: var(--bg); }
-  .booking-wrapper { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start; }
-  .booking-intro h2 { font-size: clamp(28px, 4vw, 44px); text-transform: uppercase; margin-bottom: 16px; }
-  .booking-intro h2 .accent { color: var(--accent); }
-  .booking-intro p { color: var(--ink-dim); font-size: 16px; margin: 0 0 12px; }
-  .booking-intro .sub-note {
-    font-size: 13px; color: var(--ink-dim); opacity: 0.6;
-    border-left: 2px solid var(--rule); padding-left: 12px; margin-top: 20px;
-  }
-  .booking-card {
-    background: var(--surface); border: 1px solid var(--rule);
-    border-radius: 6px; overflow: hidden; position: relative;
-  }
-  .booking-card::before {
-    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
-    background: linear-gradient(90deg, var(--accent2), var(--accent));
-  }
-  .booking-tabs {
-    display: flex; border-bottom: 1px solid var(--rule); padding: 0 24px; gap: 0;
-  }
-  .tab-btn {
-    padding: 16px 20px; font-family: 'Oswald', sans-serif; font-size: 13px;
-    text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-dim);
-    cursor: pointer; border: none; background: transparent;
-    border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .15s, border-color .15s;
-  }
-  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
-  .tab-btn:hover { color: var(--ink); }
-  .tab-content { display: none; padding: 28px; }
-  .tab-content.active { display: block; }
-  .bform-group { margin-bottom: 14px; }
-  .bform-group label {
-    display: block; font-size: 11px; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-dim); margin-bottom: 5px;
-  }
-  .bform-group input, .bform-group select, .bform-group textarea {
-    width: 100%; background: var(--bg-alt); border: 1px solid var(--rule);
-    color: var(--ink); padding: 11px 14px;
-    font-family: 'Nunito', sans-serif; font-size: 15px;
-    border-radius: 3px; outline: none; transition: border-color .15s;
-  }
-  .bform-group input:focus, .bform-group select:focus, .bform-group textarea:focus { border-color: var(--accent); }
-  .bform-group select option { background: var(--surface); }
-  .bform-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .bform-group textarea { resize: vertical; min-height: 76px; }
-  .price-row {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 15px;
-  }
-  .price-row:last-of-type { border-bottom: 0; }
-  .price-row .p-name { color: var(--ink); font-weight: 600; }
-  .price-row .p-price { color: var(--accent); font-family: 'Oswald', sans-serif; font-size: 18px; font-weight: 700; }
-  .price-row .p-note { color: var(--ink-dim); font-size: 13px; margin-top: 2px; }
-  .book-btn {
-    width: 100%; background: var(--accent2); color: #fff; border: none; padding: 16px;
-    font-family: 'Oswald', sans-serif; font-weight: 700; text-transform: uppercase;
-    font-size: 16px; letter-spacing: 0.08em; border-radius: 3px;
-    cursor: pointer; transition: transform .15s, box-shadow .15s; margin-top: 8px;
-  }
-  .book-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(76,175,80,0.35); }
-  .book-btn.accent-btn { background: var(--accent); color: var(--accent-ink); }
-  .book-btn.accent-btn:hover { box-shadow: 0 8px 24px rgba(212,232,74,0.3); }
-  .stripe-note {
-    display: flex; align-items: center; gap: 8px;
-    margin-top: 12px; font-size: 12px; color: var(--ink-dim); justify-content: center;
-  }
-  .stripe-badge {
-    display: inline-flex; align-items: center; gap: 6px;
-    background: var(--bg); border: 1px solid var(--rule);
-    padding: 4px 10px; border-radius: 3px;
-    font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 0.08em; color: var(--ink-dim);
-  }
-  .booking-success { display: none; text-align: center; padding: 36px 24px; }
-  .booking-success .bs-icon { font-size: 52px; margin-bottom: 16px; }
-  .booking-success h3 { color: var(--accent); font-size: 24px; margin-bottom: 10px; }
-  .booking-success p { color: var(--ink-dim); font-size: 15px; margin: 0 0 20px; }
-
-  /* ── CTA BANNER ── */
-  .cta-banner {
-    position: relative; overflow: hidden;
-    text-align: center; padding: 100px 24px;
-  }
-  .cta-bg {
-    position: absolute; inset: 0;
-    background-image: url('https://images.pexels.com/photos/995308/pexels-photo-995308.jpeg?auto=compress&cs=tinysrgb&w=1600');
-    background-size: cover; background-position: center;
-    filter: brightness(0.35) saturate(0.8);
-  }
-  .cta-inner { position: relative; z-index: 1; }
-  .cta-banner h2 {
-    font-size: clamp(34px, 5vw, 58px); text-transform: uppercase;
-    margin-bottom: 12px; color: var(--accent);
-  }
-  .cta-banner p { font-size: 18px; margin: 0 0 36px; color: var(--ink-dim); font-weight: 600; }
-  .cta-banner .phone-cta {
-    display: block; font-family: 'Oswald', sans-serif; font-size: 60px; font-weight: 700;
-    color: #fff; letter-spacing: 0.02em;
-  }
-  .cta-banner .phone-cta:hover { color: var(--accent); text-decoration: none; }
-  .cta-banner .or-text {
-    font-family: 'Oswald', sans-serif; font-size: 14px;
-    letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-dim); margin: 16px 0;
-  }
-  .cta-banner .btn-outline {
-    background: transparent; color: var(--accent);
-    border: 2px solid var(--accent);
-    padding: 16px 36px; font-family: 'Oswald', sans-serif; font-weight: 700;
-    text-transform: uppercase; font-size: 16px; letter-spacing: 0.06em;
-    border-radius: 3px; display: inline-block; transition: all .15s;
-  }
-  .cta-banner .btn-outline:hover { background: var(--accent); color: var(--accent-ink); text-decoration: none; }
-
-  /* ── FOOTER ── */
-  footer {
-    background: var(--bg-alt); border-top: 1px solid var(--rule);
-    padding: 50px 0 28px; color: var(--ink-dim); font-size: 14px;
-  }
-  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 36px; }
-  footer h4 {
-    font-family: 'Oswald', sans-serif; text-transform: uppercase;
-    color: var(--ink); font-size: 13px; letter-spacing: 0.12em; margin: 0 0 14px;
-  }
-  footer p { margin: 0 0 10px; line-height: 1.6; }
-  footer a { color: var(--ink-dim); display: block; margin-bottom: 6px; }
-  footer a:hover { color: var(--accent); }
-  .legal {
-    border-top: 1px solid var(--rule); padding-top: 22px;
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px;
-  }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-    .hero { min-height: auto; }
-    .trust-grid { grid-template-columns: 1fr 1fr; }
-    .services-grid { grid-template-columns: 1fr; }
-    .humor-grid { grid-template-columns: 1fr; }
-    .gallery-grid { grid-template-columns: 1fr 1fr; }
-    .gallery-item.featured { grid-column: span 2; }
-    .whychris-grid { grid-template-columns: 1fr; gap: 40px; }
-    .booking-wrapper { grid-template-columns: 1fr; gap: 40px; }
-    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
-    .phone-big { font-size: 34px; }
-    .bform-two { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 540px) {
-    .trust-grid { grid-template-columns: 1fr 1fr; }
-    .gallery-grid { grid-template-columns: 1fr; }
-    .gallery-item.featured { grid-column: span 1; }
-    .gallery-item.featured img { height: 220px; }
-    .nav-book { display: none; }
-  }
-</style>
 </head>
 <body>
 
@@ -524,8 +51,10 @@
       Chris's Affordable Lawn Care
     </div>
     <div class="nav-links">
+      <a href="#areas" class="nav-book">Service Areas</a>
       <a href="#gallery" class="nav-book">Our Work</a>
       <a href="#book" class="nav-book">Book Online</a>
+      <a href="sms:+13342356485" class="nav-book">Text Us</a>
       <a href="tel:+13342356485" class="nav-cta">Call 334-235-6485</a>
     </div>
   </div>
@@ -536,21 +65,25 @@
   <div class="hero-bg" id="hero-bg"></div>
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow">Pensacola, FL &amp; Surrounding Areas — Locally Owned &amp; Operated</span>
+      <span class="eyebrow">Pensacola, FL &amp; Mobile, Foley, Summerdale, Robertsdale &amp; Orange Beach, AL — Locally Owned &amp; Operated</span>
       <h1>Lawn Care You Can <span class="accent">Afford</span></h1>
       <p class="tagline-quote">"Why not hire me?"</p>
       <p class="lede">Stop fighting with the family about whose turn it is to mow. Chris's crew handles it — shrub trimming, lawn maintenance, flower beds, tree trimming — done right, priced fair. Free estimates, no obligation.</p>
       <div class="hero-btns">
         <a href="tel:+13342356485" class="btn btn-primary">📞 Call for Free Estimate</a>
-        <a href="#book" class="btn btn-green">📅 Book Online</a>
+        <a href="sms:+13342356485" class="btn btn-green">💬 Text Chris</a>
         <a href="#gallery" class="btn btn-secondary">See Our Work</a>
       </div>
     </div>
 
     <aside class="contact-card">
-      <div class="card-label">Call Chris Directly</div>
+      <div class="card-label">Call or Text Chris Directly</div>
       <a href="tel:+13342356485" class="phone-big">334-235-6485</a>
       <div class="phone-note">Free estimates — no pressure, no charge to look</div>
+      <div class="contact-btns">
+        <a href="tel:+13342356485" class="btn btn-primary" style="flex:1;justify-content:center;">📞 Call</a>
+        <a href="sms:+13342356485" class="btn btn-green" style="flex:1;justify-content:center;">💬 Text</a>
+      </div>
       <hr class="card-divider">
       <div class="form-title">Or Request a Callback</div>
       <div id="contact-form">
@@ -604,7 +137,7 @@
     </div>
     <div class="trust-item">
       <div class="t-icon">📍</div>
-      <div class="t-label">Pensacola Owned</div>
+      <div class="t-label">FL &amp; AL Gulf Coast</div>
       <div class="t-detail">Local crew, not a franchise</div>
     </div>
     <div class="trust-item">
@@ -647,7 +180,7 @@
   <div class="container">
     <div class="section-head">
       <h2>What We <span class="accent">Handle</span></h2>
-      <p>Full lawn and yard services for Pensacola homeowners — done right by a crew that takes pride in the work.</p>
+      <p>Full lawn and yard services for homeowners across the FL/AL Gulf Coast — done right by a crew that takes pride in the work.</p>
     </div>
     <div class="services-grid">
       <div class="service-card">
@@ -686,13 +219,61 @@
   </div>
 </section>
 
+<!-- SERVICE AREAS -->
+<section class="areas-section" id="areas">
+  <div class="container">
+    <div class="section-head">
+      <h2>Proudly Serving <span class="accent">Your Area</span></h2>
+      <p>Based in Pensacola, FL and serving homeowners across the Gulf Coast — including Baldwin &amp; Mobile Counties, AL.</p>
+    </div>
+    <div class="areas-grid">
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Pensacola, FL</h3>
+        <p>Lawn maintenance, shrub trimming, flower beds &amp; tree trimming for Pensacola, Pace, Gulf Breeze &amp; Milton.</p>
+        <a href="tel:+13342356485" class="area-link">Call for a Free Estimate →</a>
+      </div>
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Mobile, AL</h3>
+        <p>Reliable lawn care for Mobile County homeowners — mowing, trimming, and yard cleanup done right.</p>
+        <a href="mobile-al-lawn-care.html" class="area-link">Mobile, AL Lawn Care →</a>
+      </div>
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Foley, AL</h3>
+        <p>Affordable, dependable lawn maintenance and shrub trimming serving Foley &amp; Baldwin County.</p>
+        <a href="foley-al-lawn-care.html" class="area-link">Foley, AL Lawn Care →</a>
+      </div>
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Summerdale, AL</h3>
+        <p>Full lawn care — mowing, edging, flower beds &amp; tree trimming — for Summerdale homeowners.</p>
+        <a href="summerdale-al-lawn-care.html" class="area-link">Summerdale, AL Lawn Care →</a>
+      </div>
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Robertsdale, AL</h3>
+        <p>Locally trusted lawn maintenance and yard cleanup serving Robertsdale &amp; the surrounding area.</p>
+        <a href="robertsdale-al-lawn-care.html" class="area-link">Robertsdale, AL Lawn Care →</a>
+      </div>
+      <div class="area-card">
+        <span class="a-icon">📍</span>
+        <h3>Orange Beach, AL</h3>
+        <p>Keeping coastal yards and rental properties sharp with dependable mowing and trimming service.</p>
+        <a href="orange-beach-al-lawn-care.html" class="area-link">Orange Beach, AL Lawn Care →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- GALLERY -->
 <section class="gallery-section" id="gallery">
   <div class="container">
     <div class="gallery-intro">
       <div class="section-head" style="margin-bottom:0;">
         <h2>Our <span class="accent">Work</span></h2>
-        <p>Years of yards across Pensacola and surrounding areas.</p>
+        <p>Years of yards across Pensacola, FL and the Alabama Gulf Coast.</p>
       </div>
       <p class="gallery-note">Photos shown are representative of our work quality. Client property photos used with permission or replaced with similar stock for privacy.</p>
     </div>
@@ -743,15 +324,15 @@
       </li>
       <li>
         <span class="pt-marker">✓</span>
-        <span>Affordable pricing — built around what Pensacola homeowners can actually budget for.</span>
+        <span>Affordable pricing — built around what Gulf Coast homeowners can actually budget for.</span>
       </li>
       <li>
         <span class="pt-marker">✓</span>
-        <span>Call Chris direct at 334-235-6485 — the owner picks up and answers your questions himself.</span>
+        <span>Call or text Chris direct at 334-235-6485 — the owner picks up and answers your questions himself.</span>
       </li>
       <li>
         <span class="pt-marker">✓</span>
-        <span>Serving Pensacola, Pace, Gulf Breeze, Milton &amp; all of Escambia County.</span>
+        <span>Serving Pensacola, Pace, Gulf Breeze &amp; Milton, FL, plus Mobile, Foley, Summerdale, Robertsdale &amp; Orange Beach, AL.</span>
       </li>
     </ul>
   </div>
@@ -885,10 +466,10 @@
   <div class="cta-bg"></div>
   <div class="cta-inner">
     <h2>Done Arguing About the Lawn?</h2>
-    <p>Call Chris — free estimate, no pressure, just a fair quote from a local crew.</p>
+    <p>Call or text Chris — free estimate, no pressure, just a fair quote from a local crew.</p>
     <a href="tel:+13342356485" class="phone-cta">334-235-6485</a>
     <div class="or-text">— or —</div>
-    <a href="#book" class="btn-outline">Book Online ↑</a>
+    <a href="sms:+13342356485" class="btn-outline">💬 Text Chris</a>
   </div>
 </section>
 
@@ -898,11 +479,19 @@
     <div class="footer-grid">
       <div>
         <h4>Chris's Affordable Lawn Care</h4>
-        <p>Locally owned and operated lawn care serving Pensacola, Pace, Gulf Breeze, Milton &amp; surrounding Escambia County. Shrub trimming, lawn maintenance, flower beds, and tree trimming. Free estimates on every job.</p>
+        <p>Locally owned and operated lawn care serving Pensacola, Pace, Gulf Breeze &amp; Milton, FL, plus Mobile, Foley, Summerdale, Robertsdale &amp; Orange Beach, AL. Shrub trimming, lawn maintenance, flower beds, and tree trimming. Free estimates on every job.</p>
+        <div class="area-pills">
+          <a href="mobile-al-lawn-care.html" class="area-pill">Mobile, AL</a>
+          <a href="foley-al-lawn-care.html" class="area-pill">Foley, AL</a>
+          <a href="summerdale-al-lawn-care.html" class="area-pill">Summerdale, AL</a>
+          <a href="robertsdale-al-lawn-care.html" class="area-pill">Robertsdale, AL</a>
+          <a href="orange-beach-al-lawn-care.html" class="area-pill">Orange Beach, AL</a>
+        </div>
       </div>
       <div>
         <h4>Contact</h4>
-        <a href="tel:+13342356485">334-235-6485</a>
+        <a href="tel:+13342356485">Call: 334-235-6485</a>
+        <a href="sms:+13342356485">Text: 334-235-6485</a>
         <p style="margin-top:10px;color:var(--ink-dim);">Mon–Sat, daytime hours</p>
       </div>
       <div>
@@ -916,68 +505,12 @@
     </div>
     <div class="legal">
       <span>© <span id="year"></span> Chris's Affordable Lawn Care · Chris Childs · All rights reserved.</span>
-      <span>Pensacola, FL — Locally Owned &amp; Operated</span>
+      <span>Pensacola, FL &amp; Gulf Coast AL — Locally Owned &amp; Operated</span>
     </div>
   </div>
 </footer>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Date picker min = today
-  const di = document.getElementById('b-date');
-  if (di) di.min = new Date().toISOString().split('T')[0];
-
-  // Subtle hero parallax
-  window.addEventListener('scroll', () => {
-    const bg = document.getElementById('hero-bg');
-    if (bg) bg.style.transform = `scale(1.03) translateY(${window.scrollY * 0.15}px)`;
-  });
-
-  function submitForm() {
-    const name = document.getElementById('fname').value.trim();
-    const phone = document.getElementById('fphone').value.trim();
-    if (!name || !phone) { alert('Please enter your name and phone number so Chris can call you back.'); return; }
-    document.getElementById('contact-form').style.display = 'none';
-    document.getElementById('form-success').style.display = 'block';
-    console.log('Callback Lead:', { name, phone, service: document.getElementById('fservice').value, notes: document.getElementById('fnotes').value });
-  }
-
-  function submitBooking() {
-    const fname = document.getElementById('b-fname').value.trim();
-    const phone = document.getElementById('b-phone').value.trim();
-    const address = document.getElementById('b-address').value.trim();
-    const service = document.getElementById('b-service').value;
-    if (!fname || !phone || !address || !service) { alert('Please fill in your name, phone, address, and service type to book.'); return; }
-    document.getElementById('booking-form').style.display = 'none';
-    document.getElementById('booking-success').style.display = 'block';
-    console.log('Booking:', { name: fname + ' ' + document.getElementById('b-lname').value, phone, email: document.getElementById('b-email').value, address, service, date: document.getElementById('b-date').value, time: document.getElementById('b-time').value, notes: document.getElementById('b-notes').value });
-  }
-
-  function switchTab(tab, e) {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-    document.getElementById('tab-' + tab).classList.add('active');
-    if (e && e.target) e.target.classList.add('active');
-  }
-
-  function openLightbox(el) {
-    const img = el.querySelector('img');
-    const label = el.querySelector('.g-label');
-    document.getElementById('lightbox-img').src = img.src.replace('w=600','w=1200').replace('w=900','w=1400');
-    document.getElementById('lightbox-img').alt = img.alt;
-    document.getElementById('lightbox-caption').textContent = label ? label.textContent : '';
-    document.getElementById('lightbox').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>
